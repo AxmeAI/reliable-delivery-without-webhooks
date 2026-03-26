@@ -1,0 +1,15 @@
+{
+  "name": "reliable-delivery-without-webhooks",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "tsx main.ts",
+    "agent": "tsx agent.ts"
+  },
+  "dependencies": {
+    "@axme/axme": "^0.1.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  }
+}

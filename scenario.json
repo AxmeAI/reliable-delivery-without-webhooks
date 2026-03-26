@@ -1,0 +1,41 @@
+{
+  "scenario_id": "reliable-delivery.demo.v1",
+  "title": "Reliable delivery without webhooks - order processing",
+  "description": "Order processing service receives orders via SSE stream delivery. No webhook endpoints, no retry logic, no dead letter queues. At-least-once delivery built in.",
+
+  "agents": [
+    {
+      "role": "order_processor",
+      "address": "order-processor-demo",
+      "display_name": "Order Processor",
+      "delivery_mode": "stream",
+      "create_if_missing": true
+    }
+  ],
+
+  "workflow": {
+    "steps": [
+      {
+        "step_id": "process_order",
+        "tool_id": "tool.agent.task.v1",
+        "assigned_to": "order_processor",
+        "step_deadline_seconds": 120
+      }
+    ]
+  },
+
+  "intent": {
+    "type": "intent.order.process.v1",
+    "payload": {
+      "order_id": "ORD-2026-00142",
+      "customer": "acme-corp",
+      "items": [
+        {"sku": "WIDGET-A", "quantity": 100, "unit_price": 24.99},
+        {"sku": "GADGET-B", "quantity": 50, "unit_price": 49.99}
+      ],
+      "total": 4999.50,
+      "priority": "standard"
+    },
+    "max_delivery_attempts": 3
+  }
+}
