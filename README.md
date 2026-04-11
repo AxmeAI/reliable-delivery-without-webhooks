@@ -5,7 +5,7 @@ Webhook retry is everyone's problem. AXME eliminates it with 5 delivery bindings
 Stop building webhook retry logic. Exponential backoff? Jitter? Dead letter queues? Thundering herd? AXME gives you 5 delivery options with at-least-once guarantees. The receiver chooses how to get messages. No webhook endpoint needed.
 
 > **Alpha** - Built with [AXME](https://github.com/AxmeAI/axme) (AXP Intent Protocol).
-> [cloud.axme.ai](https://cloud.axme.ai) - [hello@axme.ai](mailto:hello@axme.ai)
+> [cloud.axme.ai](https://cloud.axme.ai) - [contact@axme.ai](mailto:contact@axme.ai)
 
 ---
 
